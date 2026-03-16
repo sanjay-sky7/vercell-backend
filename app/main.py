@@ -24,7 +24,7 @@ from app.routers import (
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     # Startup
-    await init_db()
+    
     yield
     # Shutdown (nothing to tear down for now)
 
